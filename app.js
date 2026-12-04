@@ -21,7 +21,7 @@ app.get('/api/pris', (req, res) => {
     return res.status(400).json({ fel: 'antal måste vara ett heltal mellan 1 och 20' });
   }
   res.json({ antal, summa: BILJETTPRIS * antal });
-
+});
 
 app.get('/api/bokningar', (req, res) => res.json({ bokningar }));
 
